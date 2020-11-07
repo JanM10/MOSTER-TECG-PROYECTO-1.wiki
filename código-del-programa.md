@@ -19,7 +19,7 @@ Ventana Cliente parte  5:
 
 Ventana Cliente parte  6:
 
-1. En esta venta se le asigna la vida al jugador al igual que su maná, se estable que cunado la vida llegua  0 este perderá, y que el máximo de maná que este pueda poseer es 1000
+1. En esta venta se le asigna la vida al jugador al igual que su maná, se estable que cunado la vida llegue a 0 este perderá, y que el máximo de maná que este pueda poseer es 1000, cada ronda que pase el jugador obtiene 25% de mana y en caso de tener el mana al máximo este no seguirá aumentando. 
 
 
 Ventana Inicio 1:
