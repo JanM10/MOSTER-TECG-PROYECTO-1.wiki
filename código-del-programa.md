@@ -1,19 +1,19 @@
-Ventana Cliente parte 1:
+VentanaJuegoCliente  parte 1:
 1. Se crea la Clase VentanaJuegoCliente que extiende de javax.swingJframe.
 2. Se crean las componentes, al giual que el hilo.
 3.Se establece el servidor
 4. se crea la variable privada initComponent, que a su vez crea los botones de enviar, al igual que el espacio destinado para la vida.
 
 
-Ventana Cliente parte 2:
+VentanaJuegoCliente  parte 2:
 1. Se crean los espacios para los Jlabel de texto y el botón de enviar.
 2.Se definen los lugares específicos en donde se van a ubicar la vida, el botón de enviar, el maná actual que el jugador posee además del puerto.
 
 
-Ventana Cliente parte 3,4,5 y 6:
+VentanaJuegoCliente  parte 3,4 y 5:
 1. Se autogenera el código ya que fue creado en NetBeans debido a la facilidad que este nos brinda para crear interfaces graficas, el código describe la posición exacta de cada JLabel, JButon y JText, además el tamaño de letra, Font que se utilizó y el mensaje escrito adentro en caso de tener alguno. 
 
-
+VentanaJuegoCliente parte 6:
 1. En esta venta se le asigna la vida al jugador al igual que su maná, se estable que cunado la vida llegue a 0 este perderá, y que el máximo de maná que este pueda poseer es 1000, cada ronda que pase el jugador obtiene 25% de mana y en caso de tener el mana al máximo este no seguirá aumentando. 
 
 
@@ -22,11 +22,12 @@ Ventana Inicio 1:
 2. Se describen los componentes inciales como el botón del host y del cliente, además de Jlabel.
 
 
-
-
 Clase Servidor:
-Se declaran las variables, se hace la extención de observable al giual que el impleents de runnable.
-Puerto es definido.Se hace un try and catch por si el código tira un erro que el catch lo detecte o lo "atrape",...
+Se declaran las variables, se hace la extensión de observable al igual que el impleents de runnable.
+Se define un Ip que en este caso será el local y un puerto especifico que va a estar a la escucha.
+Se hace un try and catch por si el código tira un erro que el catch lo detecte o lo "atrape", este try and catch es en caso de que el Cliente o el Host aun no se haya conectado.
+
+Clase Cliente:
 
 Clase Nodo
 Se define la Clase NodoDOble:
