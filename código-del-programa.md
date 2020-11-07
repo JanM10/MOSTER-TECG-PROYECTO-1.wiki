@@ -10,14 +10,9 @@ Ventana Cliente parte 2:
 2.Se definen los lugares específicos en donde se van a ubicar la vida, el botón de enviar, el maná actual que el jugador posee además del puerto.
 
 
-Ventana Cliente parte 3:
+Ventana Cliente parte 3,4,5 y 6:
+1. Se autogenera el código ya que fue creado en NetBeans debido a la facilidad que este nos brinda para crear interfaces graficas, el código describe la posición exacta de cada JLabel, JButon y JText, además el tamaño de letra, Font que se utilizó y el mensaje escrito adentro en caso de tener alguno. 
 
-
-Ventana Cliente parte 4:
-
-Ventana Cliente parte  5:
-
-Ventana Cliente parte  6:
 
 1. En esta venta se le asigna la vida al jugador al igual que su maná, se estable que cunado la vida llegue a 0 este perderá, y que el máximo de maná que este pueda poseer es 1000, cada ronda que pase el jugador obtiene 25% de mana y en caso de tener el mana al máximo este no seguirá aumentando. 
 
