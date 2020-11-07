@@ -1,3 +1,5 @@
+Nota: Las ventanas VentanaJuegoCliente y VentanaJuegoHost poseen exactamente el mismo código, la única diferencia es el numero de puertos, por lo tanto solo vamos a dar los detalles de una para no tener que repetirlo.
+
 VentanaJuegoCliente  parte 1:
 1. Se crea la Clase VentanaJuegoCliente que extiende de javax.swingJframe.
 2. Se crean las componentes, al giual que el hilo.
@@ -35,9 +37,6 @@ Se hace un try and catch por si el código tira un erro que el catch lo detecte 
 Clase Nodo
 Se define la Clase NodoDOble:
 se define el la varibale public int dato, además del del constructor para cundo aún no hay nodos. Por otra parte está el constructor pra ya existen nodos.
-
-Clase ProbarLasListas:
-Se importa la biblioteca javax.swimg,*;, se define la lista doble...
 
 Clase App:
 Se importan la biblioteca java.io.File, al igual que la de IOException, además de org.codehaus.jackson.map.ObjectMapper, org.codehaus.jackson.JsonParseException, org.codehaus.jackson.map.JsonMappingException, estas  últinma tienen la funcion de recorrer el código y a la vez leerlo, la función pirncipal de esta clase es leer el documento Json y pasarlo a un objeto, haciendo que el programa lea y array,lo siguiente es que el programa lee el archivo Json e imprime en la consola esos mismos datos pero ya en objetos para ponerlos en la pila y así poder seguir con el juego.
