@@ -24,10 +24,13 @@ Ventana Inicio 1:
 
 Clase Servidor:
 Se declaran las variables, se hace la extensión de observable al igual que el impleents de runnable.
-Se define un Ip que en este caso será el local y un puerto especifico que va a estar a la escucha.
+Se define un server socket y un puerto el cual va dentro de este, además un DataInputStream el cual acepta los mensajes que se le envíen.
 Se hace un try and catch por si el código tira un erro que el catch lo detecte o lo "atrape", este try and catch es en caso de que el Cliente o el Host aun no se haya conectado.
 
 Clase Cliente:
+Se declaran las variables, se hace la extensión de observable al igual que el impleents de runnable.
+Se define un Ip que en este caso será el local y un puerto especifico que va a estar a la escucha.
+Se hace un try and catch por si el código tira un erro que el catch lo detecte o lo "atrape", este try and catch es en caso de que el Cliente o el Host aun no se haya conectado.
 
 Clase Nodo
 Se define la Clase NodoDOble:
