@@ -23,26 +23,19 @@ Ventana Inicio 1:
 1. Se crea la clase VentanaInciio que extiende de javax.swing.Jframe.
 2. Se describen los componentes inciales como el botón del host y del cliente, además de Jlabel.
 
-Ventana Inicio 2:
-1.
-2.
-3.
-4.
-5.
-
-Ventana Inicio 3:
-1.
-2.
-3.
-4.
-5.
 
 
-Ventana Inicio 4:
-1.
-2.
-3.
-4.
-5.
 
+Clase Servidor:
+Se declaran las variables, se hace la extención de observable al giual que el impleents de runnable.
+Puerto es definido.Se hace un try and catch por si el código tira un erro que el catch lo detecte o lo "atrape",...
 
+Clase Nodo
+Se define la Clase NodoDOble:
+se define el la varibale public int dato, además del del constructor para cundo aún no hay nodos. Por otra parte está el constructor pra ya existen nodos.
+
+Clase ProbarLasListas:
+Se importa la biblioteca javax.swimg,*;, se define la lista doble...
+
+Clase App:
+Se importan la biblioteca java.io.File, al igual que la de IOException, además de org.codehaus.jackson.map.ObjectMapper, org.codehaus.jackson.JsonParseException, org.codehaus.jackson.map.JsonMappingException, estas  últinma tienen la funcion de recorrer el código y a la vez leerlo, la función pirncipal de esta clase es leer el documento Json y pasarlo a un objeto, haciendo que el programa lea y array,lo siguiente es que el programa lee el archivo Json e imprime en la consola esos mismos datos pero ya en objetos para ponerlos en la pila y así poder seguir con el juego.
